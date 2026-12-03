@@ -998,7 +998,7 @@ static void poll_gamepad(App *a, double now_ms) {
 }
 
 /* The look-around view: the hat of a flight stick, else the right stick of
- * a gamepad, else forward. A view key is only sent when the view changes. */
+ * a gamepad, else forward. A view key is only sent when the direction changes. */
 static void update_view(App *a) {
     int used = (a->pad && a->cfg.rstick_views) || (a->stick && a->cfg.stk_hat_views);
     if (!used || !machine_in_3d(a->m)) return;
